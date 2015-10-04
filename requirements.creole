@@ -1,0 +1,10 @@
+==Gestão de Requisitos==
+
+|= Requisito|= Descrição|
+|**R.01**| Enquanto um **utilizador** eu quero **ver** catálogos de artigos. |
+|**R.02**| Enquanto um **utilizador** eu quero **listar** artigos com variados filtros. |
+|**R.03**| Enquanto um **utilizador** eu quero **ver** a página do armazém. |
+|**R.04**| Enquanto um **utilizador** eu quero **ver** catálogos de flores. |
+|**R.05**| Enquanto um **utilizador** eu quero **listar** os artigos de uma loja com variados filtros. |
+|**R.06**| Enquanto um **utilizador** eu quero **ver** a página do artigo. |
+|**R.07**| Enquanto um **utilizador** eu quero **ver** onde um determinado artigo está em stock. |
